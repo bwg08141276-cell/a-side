@@ -1,4 +1,4 @@
-aside-batang-regular.woff2, aside-batang-bold.woff2 는 KoPubWorld바탕체 Light, Bold에서 한자 등 일부 글자를 덜어 낸 수정본이며, 아래 약관에 따라 배포합니다.
+이 폴더의 aside-*.woff2 는 KoPubWorld바탕체와 KoPubWorld돋움체에서 한자 등 일부 글자를 덜어 낸 수정본이며, 아래 약관에 따라 배포합니다.
 저작권: 문화체육관광부, 한국출판인회의
 
 # ‘KoPub서체’ 및 ‘KoPubWorld서체’ 라이선스 약관
