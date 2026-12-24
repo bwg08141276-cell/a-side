@@ -65,5 +65,5 @@ thead th{font-family:var(--dotum);border-bottom:1px solid #000}
 .entitle{text-align:center;text-indent:0;font-size:1.7rem;line-height:1.45;margin:1.2rem 0 1.8rem;text-wrap:balance}
 .end{font-size:1.3rem;line-height:1.6;border-top:1px solid #000;margin-top:2.6rem;padding-top:.8rem;text-align:left}
 
-@page{size:176mm 258mm;margin:0}
-@media print{html{font-size:calc(176mm/60)}body{background:none}#pages{padding:0}.page{margin:0;break-after:page}}
+@page{size:176mm 258.4mm;margin:0}
+@media print{html{font-size:calc(176mm/60)}body{background:none}#pages{padding:0}.page{margin:0;break-after:page}.page:last-child{break-after:auto}}
